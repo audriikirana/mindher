@@ -1,0 +1,279 @@
+body{
+    background:linear-gradient(
+    180deg,
+    #f8f5ff 0%,
+    #f2edff 100%
+    );
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    background:#fff;
+    border-right:none;
+    padding:25px;
+    box-shadow:5px 0 20px rgba(0,0,0,.05);
+}
+
+.logo{
+    color:#8b5cf6;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:35px;
+}
+
+.menu a{
+    display:block;
+    text-decoration:none;
+    color:#666;
+    padding:14px 18px;
+    margin-bottom:10px;
+    border-radius:16px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.menu a:hover{
+    background:#f3ecff;
+    color:#8b5cf6;
+    transform:translateX(5px);
+}
+
+.menu .active{
+    background:#ede2ff;
+    color:#8b5cf6;
+    font-weight:600;
+}
+
+/* CONTENT */
+
+.content{
+    margin-left:280px;
+    padding:35px;
+}
+
+/* WELCOME */
+
+.welcome-card{
+    background:linear-gradient(
+    135deg,
+    #d8c1ff,
+    #f5d8ff
+    );
+    border-radius:30px;
+    padding:35px;
+    color:#4a3d72;
+    box-shadow:0 15px 30px rgba(155,109,255,.15);
+}
+
+.welcome-card h2{
+    font-size:36px;
+    font-weight:700;
+}
+
+.welcome-card p{
+    font-size:16px;
+    opacity:.9;
+}
+
+/* MOOD */
+
+.mood-box{
+    background:white;
+    border-radius:30px;
+    padding:25px;
+    margin-top:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.mood-item{
+    width:110px;
+    height:110px;
+    background:white;
+    border:none;
+    border-radius:25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(155,109,255,.10);
+}
+
+.mood-item:hover{
+    transform:
+    translateY(-8px)
+    scale(1.05);
+
+    background:#f6efff;
+}
+
+.emoji{
+    font-size:42px;
+}
+
+/* ACTION CARD */
+
+.action-card{
+    background:linear-gradient(
+    135deg,
+    #f4e7ff,
+    #fff1fb
+    );
+    border-radius:30px;
+    padding:30px;
+    margin-top:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+/* BUTTON */
+
+.btn-mindher{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    border-radius:15px;
+    padding:12px 25px;
+    font-weight:600;
+}
+
+.btn-mindher:hover{
+    background:#7647e5;
+    color:white;
+}
+
+/* STAT */
+
+.stat-card{
+    background:white;
+    border-radius:25px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-6px);
+}
+
+.stat-card h5{
+    color:#777;
+}
+
+.stat-card p{
+    font-size:20px;
+    font-weight:bold;
+    color:#8b5cf6;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#cdb3ff;
+    border-radius:20px;
+}
+/* DESIGN FILE BINDER MINI ESTETIK */
+.file-binder-link {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+}
+
+.file-binder-card {
+    background: linear-gradient(135deg, #ffffff 0%, #fbf9ff 100%);
+    border: 1.5px solid #e9e3f5;
+    border-radius: 16px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.03);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* Efek lingkaran binder di sisi kiri */
+.binder-rings {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 15px 0;
+}
+.binder-rings span {
+    width: 100%;
+    height: 4px;
+    background: #cbd5e1;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Kotak Ikon Dokumen */
+.file-icon-box {
+    width: 44px;
+    height: 44px;
+    background: #f0fdf4;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #16a34a;
+    font-size: 22px;
+    transition: transform 0.3s ease;
+}
+
+/* Detail Teks Berkas */
+.file-info-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex-grow: 1;
+}
+.file-info-text .file-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b5563;
+}
+.file-info-text .file-size {
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+/* Panah Aksi */
+.file-action-arrow {
+    font-size: 18px;
+    color: #a78bfa;
+    transition: all 0.3s ease;
+}
+
+/* EFEK KETIKA KURSOR MENYENTUH FILE (HOVER) */
+.file-binder-card:hover {
+    border-color: #c4b5fd;
+    box-shadow: 0 10px 25px rgba(124, 58, 237, 0.08);
+    transform: translateY(-2px);
+    background: #ffffff;
+}
+.file-binder-card:hover .file-icon-box {
+    transform: scale(1.05);
+    background: #16a34a;
+    color: #ffffff;
+}
+.file-binder-card:hover .file-action-arrow {
+    color: #7c3aed;
+    transform: translateX(2px) translateY(-2px);
+}
